@@ -1,38 +1,93 @@
-<img src="./assets/hero.svg" width="100%" alt="Abhishek Oli, data engineer building DagForge and DataSentinel" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <img src="./assets/hero-light.svg" width="100%" alt="Abhishek Oli, Lead Data Engineer. Quiet systems. Loud results." />
+</picture>
 
-I'm building two SaaS products that make data pipelines easier to ship and data easier to trust. Based in Delhi NCR, India.
+<p align="center">
+  <a href="https://oliabhi.github.io/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/oliabhi">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.x.com/AbhishekOli11">X</a> &nbsp;·&nbsp;
+  <a href="mailto:oliabhi2016@gmail.com">Email</a>
+</p>
 
-<a href="mailto:oliabhishek80@gmail.com"><img src="./assets/link-email.svg" height="44" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/abhishek-oli-81768a145/"><img src="./assets/link-linkedin.svg" height="44" alt="LinkedIn" /></a>
-<a href="https://www.x.com/AbhishekOli11"><img src="./assets/link-x.svg" height="44" alt="X" /></a>
+I lead the lending data platform for a leading U.S. bank: 50+ datasets on Hadoop, Spark and Hive, with architecture, delivery and production operations in my hands. 7+ years in data and software, based in Greater Noida, India.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/results-dark.svg" />
+  <img src="./assets/results-light.svg" width="100%" alt="2TB+ processed every day. 99.9% reliable by design. 40% faster Spark workloads." />
+</picture>
 
 ## What I'm building
 
-<img src="./assets/dagforge.svg" width="100%" alt="DagForge: pipelines, forged from metadata. In development." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dagforge-dark.svg" />
+  <img src="./assets/dagforge-light.svg" width="100%" alt="DagForge: governed Airflow pipelines from a YAML file. In development." />
+</picture>
 
-**DagForge** turns one YAML definition into a tested Apache Airflow pipeline. It composes steps from 28 templates, generates the test data, runs pass and fail scenarios, and produces a test report ready for sign-off.
+**DagForge** builds governed data pipelines on Apache Airflow. Describe a pipeline in YAML, pick steps from a catalog of 28 templates, and it generates the DAG with audit, lineage and data quality checks built in.
 
 <br />
 
-<img src="./assets/datasentinel.svg" width="100%" alt="DataSentinel: your data ecosystem, one intelligent canvas. In development." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/datasentinel-dark.svg" />
+  <img src="./assets/datasentinel-light.svg" width="100%" alt="DataSentinel: answers data quality questions with AI. In development." />
+</picture>
 
 **DataSentinel** is a platform for data quality, lineage and governance. It maps how data assets connect, monitors them with quality rules, and shows what sits downstream when something breaks.
 
-## Earlier projects
+Also in the works: **AtlasAI**, which reads repos, maps lineage and speeds up onboarding.
 
-<a href="https://github.com/oliabhi/GeminiPro-Imagesummarizer-Prompt"><img src="./assets/project-gemini.svg" width="100%" alt="Gemini Pro Image Summarizer: prompt-driven image summaries with Gemini Pro" /></a>
+## Skills
 
-<a href="https://github.com/oliabhi/KAFKA-ScalableFoodOrderApp_Backend"><img src="./assets/project-kafka.svg" width="100%" alt="Scalable Food Order Backend: event-driven ordering backend on Kafka" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/file-dark.svg" />
+  <img src="./assets/file-light.svg" width="100%" alt="PySpark; Hadoop and Hive; BigQuery; batch and stream on Dataproc, Dataflow and Pub/Sub; Dataplex governance; Airflow and CI/CD; GenAI web apps; team leadership" />
+</picture>
 
-## Stack
+## Experience
 
-<img src="./assets/stack.svg" width="100%" alt="Python, MySQL, Docker, Linux, AWS, Google Cloud, Heroku, Git" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/record-dark.svg" />
+  <img src="./assets/record-light.svg" width="100%" alt="2024 Lead Data Engineer, Incedo, leading U.S. bank. 2022 Senior Data Engineer, Blackbuck Insights. 2021 Associate Data Engineer, Vuclip, VIU OTT. 2019 Associate Software Engineer, Wipro, ICICI Bank. 2019 Associate Software Engineer, WebBee Global." />
+</picture>
 
-## GitHub activity
+<details>
+<summary><b>Open the full record</b></summary>
 
-<a href="https://github.com/oliabhi"><img src="https://github-readme-stats.vercel.app/api?username=oliabhi&show_icons=true&title_color=ff6a3d&text_color=eef3f8&icon_color=bfe3ff&bg_color=0a0e14&hide_border=true&border_radius=12" alt="GitHub stats for oliabhi" /></a>
-<a href="https://github.com/oliabhi"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliabhi&layout=compact&langs_count=8&title_color=ff6a3d&text_color=eef3f8&bg_color=0a0e14&hide_border=true&border_radius=12&custom_title=Top%20Languages" alt="Top languages for oliabhi" /></a>
+**Incedo, leading U.S. bank** (Lead Data Engineer, 2024)
+- Built 15+ Python/PySpark and SQL pipelines on Hive and HDFS
+- Made ETL fault-tolerant and idempotent, with retries and alerting
+- Lead 4+ engineers and analysts through design and code reviews
 
-## Let's talk
+**Blackbuck Insights** (Senior Data Engineer, 2022)
+- Built an ML-driven analytics platform that improved decision accuracy by 25%
+- Designed PySpark ingestion on Serverless Spark, Dataproc and Data Fusion, orchestrated with Airflow and CI/CD
+- Cut dataset onboarding by 50% with reusable ETL frameworks, and added Dataplex governance and GenAI web apps
 
-I'm learning generative AI and scaling web apps, and I'm open to collaborating on anything data related. [Email me](mailto:oliabhishek80@gmail.com).
+**Vuclip, VIU OTT** (Associate Data Engineer, 2021)
+- Built Apache Beam batch and streaming pipelines in Python, SQL and Java
+- Powered Tableau dashboards for DAU, MAU and video views
+- Cut BigQuery costs by 30%, and improved SLA adherence with Airflow DAGs
+
+**Wipro, ICICI Bank** (Associate Software Engineer, 2019)
+- Developed Finacle workflows used across 14+ geographies, with data modeling and ETL for banking modules
+- Built internal tracking tools
+
+**WebBee Global** (Associate Software Engineer, 2019)
+- Built RESTful APIs for Shopify and BigCommerce
+- Automated financial reporting for e-commerce clients on NetSuite
+
+**Education**
+- PG Diploma, Big Data Analytics, C-DAC ACTS, 2021
+- B.Tech, Computer Science, NIET, 2019
+
+</details>
+
+<br />
+
+<a href="https://linkedin.com/in/oliabhi">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/engage-dark.svg" />
+  <img src="./assets/engage-light.svg" width="100%" alt="By introduction only. Request an introduction on LinkedIn." />
+</picture>
+</a>
