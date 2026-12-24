@@ -28,11 +28,6 @@ I'm building two SaaS products that make data pipelines easier to ship and data 
 
 <img src="./assets/stack.svg" width="100%" alt="Python, MySQL, Docker, Linux, AWS, Google Cloud, Heroku, Git" />
 
-## GitHub activity
-
-<a href="https://github.com/oliabhi"><img src="https://github-readme-stats.vercel.app/api?username=oliabhi&show_icons=true&title_color=ff6a3d&text_color=eef3f8&icon_color=bfe3ff&bg_color=0a0e14&hide_border=true&border_radius=12" alt="GitHub stats for oliabhi" /></a>
-<a href="https://github.com/oliabhi"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliabhi&layout=compact&langs_count=8&title_color=ff6a3d&text_color=eef3f8&bg_color=0a0e14&hide_border=true&border_radius=12&custom_title=Top%20Languages" alt="Top languages for oliabhi" /></a>
-
 ## Let's talk
 
 I'm learning generative AI and scaling web apps, and I'm open to collaborating on anything data related. [Email me](mailto:oliabhishek80@gmail.com).
