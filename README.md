@@ -1,93 +1,70 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <img src="./assets/hero-light.svg" width="100%" alt="Abhishek Oli, Lead Data Engineer. Quiet systems. Loud results." />
-</picture>
+I'm Abhishek Oli. I run the lending data platform for a U.S. bank, as a lead data engineer at Incedo.
 
-<p align="center">
-  <a href="https://oliabhi.github.io/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/oliabhi">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.x.com/AbhishekOli11">X</a> &nbsp;·&nbsp;
-  <a href="mailto:oliabhi2016@gmail.com">Email</a>
-</p>
+I'm also building two products. Both are in development and the repos are private for now.
 
-I lead the lending data platform for a leading U.S. bank: 50+ datasets on Hadoop, Spark and Hive, with architecture, delivery and production operations in my hands. 7+ years in data and software, based in Greater Noida, India.
+**DagForge**: you describe a pipeline in YAML. It writes the Airflow DAG, makes up the test data, and runs the tests.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/results-dark.svg" />
-  <img src="./assets/results-light.svg" width="100%" alt="2TB+ processed every day. 99.9% reliable by design. 40% faster Spark workloads." />
-</picture>
+**DataSentinel**: when a table goes bad, it shows you everything downstream that is now wrong too.
 
-## What I'm building
+The rest of my career is below. Read it from the bottom up, like any other Spark plan.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dagforge-dark.svg" />
-  <img src="./assets/dagforge-light.svg" width="100%" alt="DagForge: governed Airflow pipelines from a YAML file. In development." />
-</picture>
+```text
+>>> abhishek.explain("formatted")
 
-**DagForge** builds governed data pipelines on Apache Airflow. Describe a pipeline in YAML, pick steps from a catalog of 28 templates, and it generates the DAG with audit, lineage and data quality checks built in.
+== Physical Plan ==
+Execute InsertIntoHiveTable (10)
++- AdaptiveSparkPlan (9)
+   +- BatchEvalPython (8)
+      +- HashAggregate (7)
+         +- BroadcastHashJoin (6)
+            :- Exchange (3)
+            :  +- Project (2)
+            :     +- Scan niet (1)
+            +- BroadcastExchange (5)
+               +- Scan cdac (4)
 
-<br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/datasentinel-dark.svg" />
-  <img src="./assets/datasentinel-light.svg" width="100%" alt="DataSentinel: answers data quality questions with AI. In development." />
-</picture>
+(10) Execute InsertIntoHiveTable
+-- Incedo, 2024
+-- Lead Data Engineer, team of 4+
+Input: 2TB+ a day, 50+ datasets
+Arguments: `lending`, overwrite=true
+-- because reruns should be boring
 
-**DataSentinel** is a platform for data quality, lineage and governance. It maps how data assets connect, monitors them with quality rules, and shows what sits downstream when something breaks.
+(9) AdaptiveSparkPlan
+Arguments: isFinalPlan=false
 
-Also in the works: **AtlasAI**, which reads repos, maps lineage and speeds up onboarding.
+(8) BatchEvalPython
+-- Blackbuck Insights, 2022
+-- Senior Data Engineer
+Input [2]: [geo, transactions]
+Arguments: [ml_platform(), genai_apps()]
 
-## Skills
+(7) HashAggregate
+-- Vuclip / VIU, 2021
+-- Associate Data Engineer
+Input [1]: [clickstream]
+Keys [1]: [day]
+Functions [1]: [count(distinct user)]
+-- also cut the BigQuery bill by 30%
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/file-dark.svg" />
-  <img src="./assets/file-light.svg" width="100%" alt="PySpark; Hadoop and Hive; BigQuery; batch and stream on Dataproc, Dataflow and Pub/Sub; Dataplex governance; Airflow and CI/CD; GenAI web apps; team leadership" />
-</picture>
+(4) Scan cdac
+-- C-DAC ACTS, 2021
+Output [1]: [pg_diploma_big_data]
 
-## Experience
+(3) Exchange
+-- Wipro for ICICI Bank, 2019
+-- Finacle workflows, 14+ geographies
+Arguments: hashpartitioning(geo, 14)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/record-dark.svg" />
-  <img src="./assets/record-light.svg" width="100%" alt="2024 Lead Data Engineer, Incedo, leading U.S. bank. 2022 Senior Data Engineer, Blackbuck Insights. 2021 Associate Data Engineer, Vuclip, VIU OTT. 2019 Associate Software Engineer, Wipro, ICICI Bank. 2019 Associate Software Engineer, WebBee Global." />
-</picture>
+(2) Project
+-- WebBee Global, 2019
+-- first job, REST APIs
+Output [2]: [shopify, bigcommerce]
 
-<details>
-<summary><b>Open the full record</b></summary>
+(1) Scan niet
+-- NIET, 2019
+Output [1]: [btech_computer_science]
+```
 
-**Incedo, leading U.S. bank** (Lead Data Engineer, 2024)
-- Built 15+ Python/PySpark and SQL pipelines on Hive and HDFS
-- Made ETL fault-tolerant and idempotent, with retries and alerting
-- Lead 4+ engineers and analysts through design and code reviews
-
-**Blackbuck Insights** (Senior Data Engineer, 2022)
-- Built an ML-driven analytics platform that improved decision accuracy by 25%
-- Designed PySpark ingestion on Serverless Spark, Dataproc and Data Fusion, orchestrated with Airflow and CI/CD
-- Cut dataset onboarding by 50% with reusable ETL frameworks, and added Dataplex governance and GenAI web apps
-
-**Vuclip, VIU OTT** (Associate Data Engineer, 2021)
-- Built Apache Beam batch and streaming pipelines in Python, SQL and Java
-- Powered Tableau dashboards for DAU, MAU and video views
-- Cut BigQuery costs by 30%, and improved SLA adherence with Airflow DAGs
-
-**Wipro, ICICI Bank** (Associate Software Engineer, 2019)
-- Developed Finacle workflows used across 14+ geographies, with data modeling and ETL for banking modules
-- Built internal tracking tools
-
-**WebBee Global** (Associate Software Engineer, 2019)
-- Built RESTful APIs for Shopify and BigCommerce
-- Automated financial reporting for e-commerce clients on NetSuite
-
-**Education**
-- PG Diploma, Big Data Analytics, C-DAC ACTS, 2021
-- B.Tech, Computer Science, NIET, 2019
-
-</details>
-
-<br />
-
-<a href="https://linkedin.com/in/oliabhi">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/engage-dark.svg" />
-  <img src="./assets/engage-light.svg" width="100%" alt="By introduction only. Request an introduction on LinkedIn." />
-</picture>
-</a>
+[oliabhi.github.io](https://oliabhi.github.io/) / [LinkedIn](https://linkedin.com/in/oliabhi) / [oliabhi2016@gmail.com](mailto:oliabhi2016@gmail.com)
